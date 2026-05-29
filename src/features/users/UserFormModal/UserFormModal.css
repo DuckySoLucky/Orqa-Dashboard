@@ -1,0 +1,69 @@
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+@media (max-width: 640px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+}
+
+.user-form input,
+.user-form select {
+  width: 100%;
+  height: 48px;
+  padding: 0 var(--space-4) 0 var(--space-12);
+  background-color: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text-primary);
+  font-size: var(--text-sm);
+  outline: none;
+  transition: all var(--transition-base);
+}
+
+.user-form select {
+  padding: 0 var(--space-10) 0 var(--space-12);
+  appearance: none;
+  cursor: pointer;
+}
+
+.user-form input:focus,
+.user-form select:focus {
+  border-color: var(--color-brand);
+  background-color: var(--color-surface-3);
+  box-shadow: 0 0 0 3px var(--color-brand-ghost);
+}
+
+.modal-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.modal-input-icon {
+  position: absolute;
+  left: var(--space-4);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-secondary);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.modal-select-arrow {
+  position: absolute;
+  right: var(--space-4);
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}
